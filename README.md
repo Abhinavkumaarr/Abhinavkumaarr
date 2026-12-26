@@ -72,6 +72,6 @@ B.Tech – Computer Science and Engineering (AI/ML)
 
 ## 🤝 Connect With Me
 
-- **LinkedIn:** [Add your LinkedIn profile URL]
+- **LinkedIn:** https://www.linkedin.com/in/abhinav-kumar-4b939136b/
 - **Email:** abhinavkumar01aug@gmail.com
 
