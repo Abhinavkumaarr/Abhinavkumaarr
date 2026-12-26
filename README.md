@@ -14,7 +14,7 @@ I'm a B.Tech Computer Science student specializing in AI/ML at Bennett Universit
 
 **Languages:** Python, C++, Java, JavaScript, HTML, CSS
 
-**Frameworks & Technologies:** React.js, Flask, FastAPI, Django, Django REST Framework, Tailwind CSS
+**Frameworks & Technologies:** React.js, Flask, FastAPI, Django(Basic), Django REST Framework(Basic), Tailwind CSS
 
 **AI/ML & Data Science:** Scikit-learn, OpenCV, MediaPipe, Pandas, NumPy, Matplotlib, Seaborn
 
